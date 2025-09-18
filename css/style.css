@@ -1,0 +1,92 @@
+.redirect {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.redirect a {
+    display: inline-block;
+    margin: 0 10px;
+}
+#read-card, #write-card {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+a {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: #218838;
+}
+
+#title {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    font-size: 2.5rem;
+}
+
+#name {
+    text-align: center;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+    color: #555;
+    font-size: 2rem;
+}
+
+
+.top {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+#remove-btn {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+    margin-left: 10px;
+}
+
+.out {
+    text-align: center;
+}
+
+#add-btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#write-time, #read-time {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    color: #666;
+    font-size: 20px;
+}
